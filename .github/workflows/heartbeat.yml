@@ -14,7 +14,7 @@ jobs:
   beat:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: |
           date -u +%FT%TZ > heartbeat.txt
           git config user.name "github-actions[bot]"
